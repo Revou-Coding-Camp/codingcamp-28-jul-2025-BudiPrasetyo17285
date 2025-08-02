@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans text-black">
+
+  <!-- Header Content-->
+  <header class="flex justify-between items-center border-b border-black px-6 py-4 sticky top-0 bg-white z-50">
+
+    <!-- Logo Icon -->
+    <div class="w-14 h-14">
+      <img src="https://ozzakonveksi.com/wp-content/uploads/2023/05/blazer-pria-kantoran.jpg" alt="Budi"
+        class="rounded-full w-full h-full" />
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav>
+      <ul class="flex space-x-4">
+        <li><a href="#home" class="border border-black px-4 py-2 rounded hover:bg-gray-100">Home</a></li>
+        <li><a href="#my-profile" class="border border-black px-4 py-2 rounded hover:bg-gray-100">My Profile</a></li>
+        <li><a href="#portfolio" class="border border-black px-4 py-2 rounded hover:bg-gray-100">Portofolio</a></li>
+        <li><a href="#message-us" class="border border-black px-4 py-2 rounded hover:bg-gray-100">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Home Section -->
+    <section id="home" class="min-h-[80vh] flex flex-col items-center justify-center text-center px-4 py-12 bg-white">
+      <h1 class="text-3xl md:text-4xl font-bold mb-6">Welcome to My Portofolio Website</h1>
+      <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=800&q=80"
+        alt="foto home" class="w-[90%] max-w-md h-auto border-4 border-black shadow-md" />
+    </section>
+    <hr />
+
+    <!-- My Profile Section -->
+    <section id="my-profile" class="py-12 bg-gray-50 px-4">
+      <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-6 bg-white rounded shadow p-6">
+
+        <!-- Informasi di kiri -->
+        <div class="md:w-2/3 w-full space-y-2">
+          <h2 class="text-xl font-bold mb-4">My Profile</h2>
+          <p><strong>Nama:</strong> Budi Prasetyo</p>
+          <p><strong>Alamat:</strong> Kabupaten Purworejo</p>
+          <p><strong>Nomor HP:</strong> 081391432482</p>
+          <p><strong>Email:</strong> prasetyo17285@gmail.com</p>
+          <p class="mt-4 text-gray-600">
+            I am an informatics student and I like technology.
+          </p>
+        </div>
+
+        <!-- Foto di kanan -->
+        <div class="md:w-1/3 w-full flex justify-center">
+          <img src="https://ozzakonveksi.com/wp-content/uploads/2023/05/blazer-pria-kantoran.jpg" alt="Foto Budi"
+            class="rounded w-full max-w-xs border" />
+        </div>
+
+      </div>
+    </section>
+    <hr />
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="px-6 py-10 border-t border-gray-300">
+      <h2 class="text-xl font-semibold mb-4">My Portfolio</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>Work at Astra Daihatsu Company (2020-2022)</li>
+        <p>As a Quality Control (QC) Painting staff at PT Astra Daihatsu Motor,
+          the primary responsibility is to ensure that all painting processes meet the company’s quality standards and
+          specifications.
+          This includes inspecting painted vehicle parts for defects such as uneven coating, scratches, color
+          mismatches, or surface contamination.
+          The QC Painting team also monitors the production line, conducts regular audits, and works closely with the
+          production and engineering
+          departments to identify root causes and implement corrective actions when quality issues arise. Maintaining
+          detailed inspection records,
+          ensuring compliance with safety and environmental regulations, and continuously improving painting procedures
+          are also essential parts of
+          the role to support overall product excellence and customer satisfaction.</p>
+        <li>Redesign UI/UX Apk KAI Access (2025)</li>
+        <p>In this project, I was responsible for redesigning the user interface and user experience of the KAI Access
+          mobile application.
+          The goal was to create a more intuitive and user-friendly experience for passengers booking train tickets.
+          I conducted user research, created wireframes and prototypes, and collaborated with developers to implement
+          the new design.</p>
+      </ul>
+    </section>
+    <br><br><br />
+    <hr />
+
+    <!-- Message Us Section-->
+    <section id="message-us" class="flex flex-col md:flex-row gap-10">
+
+      <!-- FORM -->
+      <div class="md:w-1/2 w-full">
+        <h1 class="text-3xl font-bold mb-6">Message Us</h1>
+        <form id="messageForm" class="space-y-4">
+          <!-- Nama -->
+          <div class="flex items-center">
+            <label class="w-32">Nama :</label>
+            <input id="nama" type="text" placeholder="Nama" class="flex-1 border border-black p-2 rounded" />
+          </div>
+
+          <!-- Tanggal Lahir -->
+          <div class="flex items-center">
+            <label class="w-32">Tanggal Lahir :</label>
+            <input id="tglLahir" type="date" class="flex-1 border border-black p-2 rounded" />
+          </div>
+
+          <!-- Jenis Kelamin -->
+          <div class="flex items-center">
+            <label class="w-32">Jenis Kelamin :</label>
+            <div class="flex items-center gap-4">
+              <label><input type="radio" name="gender" value="Laki - Laki" /> Laki-Laki</label>
+              <label><input type="radio" name="gender" value="Perempuan" /> Perempuan</label>
+            </div>
+          </div>
+
+          <!-- Pesan -->
+          <div class="flex items-start">
+            <label class="w-32 mt-2">Pesan :</label>
+            <textarea id="pesan" placeholder="Pesan"
+              class="flex-1 border border-black p-2 rounded h-32 resize-none"></textarea>
+          </div>
+
+          <!-- Submit -->
+          <div>
+            <button type="submit" class="px-6 py-2 bg-gray-300 hover:bg-gray-400 rounded">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- OUTPUT -->
+      <div id="outputBox" class="md:w-1/2 w-full border border-black bg-blue-100 p-4 text-black rounded">
+        <p class="text-gray-600 italic">Output akan ditampilkan di sini setelah mengirim form.</p>
+      </div>
+    </section>
+
+    <!-- Footer Content -->
+    <footer class="text-center p-[20px] bg-gray-200">
+      <p>&copy; 2025 Budi Prasetyo. All rights reserved.</p>
+    </footer>
+  </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
